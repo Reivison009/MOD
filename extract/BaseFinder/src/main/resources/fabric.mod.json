@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "basefinder",
+  "version": "${version}",
+  "name": "Base Finder",
+  "description": "Finds player bases by scanning storage blocks, amethyst and relevant sounds.",
+  "authors": ["basefinder"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.basefinder.BaseFinderMod"
+    ]
+  },
+  "mixins": [
+    "basefinder.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "1.21.5",
+    "java": ">=21"
+  }
+}
